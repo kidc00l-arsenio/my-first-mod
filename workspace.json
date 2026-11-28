@@ -1,0 +1,1 @@
+{"scripts":[{"x":60,"y":60,"blocks":[{"type":"menu","vals":{}},{"type":"alert","vals":{"title":"Hello!","text":"My first mod is running"}}]}],"settings":[]}
